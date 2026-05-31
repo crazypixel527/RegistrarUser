@@ -1,0 +1,3 @@
+C:\Users\user\source\repos\practicaRegistrarUser\practicaRegistrarUser\x64\Debug\practicaRegistrarUser.vcxproj.AssemblyReference.cache
+C:\Users\user\source\repos\practicaRegistrarUser\practicaRegistrarUser\x64\Debug\practicaRegistrarUser.MyForm.resources
+C:\Users\user\source\repos\practicaRegistrarUser\practicaRegistrarUser\x64\Debug\practicaRegistrarUser.vcxproj.GenerateResource.cache
